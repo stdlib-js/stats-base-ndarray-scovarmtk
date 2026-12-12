@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-11)
+## Unreleased (2026-12-12)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`bb785d5`](https://github.com/stdlib-js/stdlib/commit/bb785d57ab9d3e57a7cbf3eb92ad5590bea4d6d9) - **docs:** use `Float32Tensor0D` in `stats/base/ndarray/scovarmtk` [(#17421)](https://github.com/stdlib-js/stdlib/pull/17421) _(by yashkakkar3, Athan Reines)_
 -   [`3940a26`](https://github.com/stdlib-js/stdlib/commit/3940a269bbbe908061301a926a9a9fa6d09c533b) - **chore:** modernize examples and benchmarks _(by Athan Reines)_
 -   [`9a51841`](https://github.com/stdlib-js/stdlib/commit/9a51841213eb13adbd6b8fe36d96c00aac9fbb17) - **bench:** refactor to use string interpolation in `stats/base` [(#11393)](https://github.com/stdlib-js/stdlib/pull/11393) _(by Karan Anand)_
 
@@ -25,10 +26,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
+-   yashkakkar3
 
 </section>
 
